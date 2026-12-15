@@ -6,7 +6,7 @@ G.initLocalComplete = false;
 var cacheData = { init: true };
 G.blockUrlSet = new Set();    // 屏蔽网址列表
 
-#// 避免抓取列表
+// 避免抓取列表
 
 G.damnUrlSet = new Set();
 
